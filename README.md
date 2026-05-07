@@ -1,4 +1,3 @@
-# Olá, Mundo Git!
-Primeiro Repositório
+# Hello! My name is Daniel Morais.
 
-Repositório criado de uma aula ao vivo!
+I am currently studying Software Engineering.
